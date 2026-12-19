@@ -16,7 +16,6 @@
 #include <QWidget>
 #include <Qt>
 #include <QtContainerFwd>
-#include <QtMinMax>
 #include <QtSwap>
 #include <boost/range/adaptors.hpp>
 #include <cyrillic-encoder/encode.hpp>
